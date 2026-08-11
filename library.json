@@ -5,5 +5,12 @@
         "isbn": "1234567890123",
         "year": 2004,
         "availability": "Available"
+    },
+    {
+        "title": "Harry Potter",
+        "author_name": "J.K Rowling",
+        "isbn": "1234567890098",
+        "year": 2010,
+        "availability": "Available"
     }
 ]
